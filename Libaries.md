@@ -1,5 +1,6 @@
-<br>
-Below is a list of all of the libraries included in this application and their purpose within it, as well as links to their pages on [npmjs.com](https://www.npmjs.com/).
+
+
+Below is a list of all of the libraries included in this application and their purpose within it, as well as links to their pages on [npmjs.com](https://www.npmjs.com).
 
 
 * [md5](https://www.npmjs.com/package/md5) - Hashing algorithm used in the process of creating signatures used for API endpoint links.
