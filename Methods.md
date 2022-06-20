@@ -20,10 +20,11 @@ Below is a list of all the API methods that can be accessed via this application
 
 `getPlayerStatus()`: Returns the status of a player.<br>
 **Menu Option Equivalent**: 'Get Player Status'.<br>
-**Note**: Outputs status as a string, does not return file or link. Like with `getPlayer()`, will return an error message if the targeted player's profile is set to private.<br>
+**Note**: Outputs status as a string, does not return file or link.<br>
 
 `getGodRanks()`: Returns the rank of each God for a specific player.<br>
 **Menu Option Equivalent**: 'Get God Ranks'.<br>
+**Note**: Like with `getPlayer()`, will return an error message if the targeted player's profile is set to private.<br>
 
 ### God and Item Methods
 
