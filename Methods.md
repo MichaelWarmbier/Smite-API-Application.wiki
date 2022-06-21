@@ -56,6 +56,9 @@ Below is a list of all the API methods that can be accessed via this application
 **Note**: This method is _very slow_, and will take up to ten seconds to actually return information, even if the match id is incorrect. The link potentially provided may also be this slow.<br>
 **Menu Option Equivalent**: 'Get Match Details'.<br>
 
+`getTopMatches()`: Returns current fifty most watched matches.<br>
+**Menu Option Equivalent**: 'Get Recent Top Matches'<br>
+
 ### Other Methods
 
 `getHirezServerStatus()`: Returns the status of every edition of Smite. Including the PC, PS4, Xbox, Switch and PC Play Test Server.<br>
