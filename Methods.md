@@ -26,6 +26,9 @@ Below is a list of all the API methods that can be accessed via this application
 **Menu Option Equivalent**: 'Get God Ranks'.<br>
 **Note**: Like with `getPlayer()`, will return an error message if the targeted player's profile is set to private.<br>
 
+`getPlayerAchievements()`: Returns statistical accolades of a specific player.<br>
+**Menu Option Equivalent**: 'Get Player Achievements'.<br>
+
 ### God and Item Methods
 
 `getInfo('gods')`: Returns information for all Gods in the game.<br>
