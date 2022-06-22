@@ -30,7 +30,7 @@ Below is a list of all the API methods that can be accessed via this application
 **Menu Option Equivalent**: 'Get Player Achievements'.<br>
 
 `getQueueStats()`: Returns statistics by God in performance for a specific game mode.<br>
-**Menu Option Equivalent**: 'Get Player Recent Game Mode Stats'<br>
+**Menu Option Equivalent**: 'Get Player Game Mode Stats'<br>
 
 ### God and Item Methods
 
