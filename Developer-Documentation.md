@@ -118,7 +118,7 @@ handleData(data, selection, link, methodName, specifics);
 **Description**: Determines what to do with data after it is retrieve from the API.<br>
 **Parameters**: data:object(_any_), selection:int(1, 2, 3), methodName:String(_any_), specifics:String(_any_)<br>
 **Returns**: Void<br>
-**Handled Errors**: None<br>
+**Handled Errors**: `Unable to create file`<br>
 
 ```js
 determineLinkFormat(methodName, targetName, signature, queue);
