@@ -5,7 +5,13 @@ While using the application, the following error messages may occur:
 `ERROR: Invalid option selected.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when invalid input was entered on a menu, specifically one with a set of pre-selected options.<br>
 
-`ERROR: Unable to fetch information. Invalid parameters?`<br>
+`ERROR: Player profile set to private.`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when player privacy flag is set.<br>
+
+`ERROR: Invalid information (God Name / Player Name / Match ID)`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when provided credentials do not return data from API.
+
+`ERROR: Unable to fetch information.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to retrieve information from the link created for the API for any reason.<br>
 
 `ERROR: Method does not exists. Please contact the developer`<br>
