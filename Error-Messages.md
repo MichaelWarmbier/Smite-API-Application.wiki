@@ -14,6 +14,9 @@ While using the application, the following error messages may occur:
 `ERROR: Unable to fetch information.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to retrieve information from the link created for the API for any reason.<br>
 
+`ERROR: Unable to create file.`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to save a local file with the retrieved API data.
+
 `ERROR: Method does not exists. Please contact the developer`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when a switch statement containing all method names defaults to none.<br>
 
