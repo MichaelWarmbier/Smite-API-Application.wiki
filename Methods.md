@@ -2,6 +2,8 @@
 
 Below is a list of all the API methods that can be accessed via this application, their descriptions and any special considerations. You can view examples of these methods and what they specifically return in the './ExampleOutput' folder.
 
+**NOTE**: At the moment, player privacy notifications are being re-implemented and will NOT appear.<br>
+
 ---
 
 ### Player Methods
