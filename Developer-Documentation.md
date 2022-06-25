@@ -178,9 +178,11 @@ main() {
 
     if (input_warrants_fourth_input)
       quaternaryPrompt();
+      // store fourth_menu_input
     
     if (input_warrants_fifth_input)
       quinaryPrompt();
+      // store fifth_menu_input
 
     handleInputAndCall();
   } while (true)
