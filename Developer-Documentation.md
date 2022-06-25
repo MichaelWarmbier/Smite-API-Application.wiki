@@ -172,11 +172,15 @@ main() {
     secondaryPrompt()
     // store second_menu_input
 
+    if (input_warrants_third_input)
     tertiaryPrompt();
     // store third_menu_input
 
     if (input_warrants_fourth_input)
       quaternaryPrompt();
+    
+    if (input_warrants_fifth_input)
+      quinaryPrompt();
 
     handleInputAndCall();
   } while (true)
