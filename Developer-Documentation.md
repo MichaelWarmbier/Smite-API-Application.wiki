@@ -1,6 +1,12 @@
 
 This page is for developers and those interested in the back-end of the application to get a more detailed explanation of how everything is intended to work.
 
+##### Something To Note
+
+Internally (within the API) the following identifiers may be translated into more well understood terms:<br>
+`League` may be interpreted as **rank**.<br>
+`Queue` may be interpreted as **game mode**.<br>
+
 ## Data
 
 The following constants are secret variables primarily for use on **Replit**. They correspond with the admin login and are used to make accessing the API often and easier process. When utilized, entering the username and password act as a substitute for the developer id and authentication key.
