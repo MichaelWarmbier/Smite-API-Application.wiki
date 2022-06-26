@@ -3,6 +3,10 @@
 
 To run this application, you first need to have **Nodejs** installed. You can install Node by visiting [its website](https://nodejs.org/en/download/) or by using the following commands on Linux Operating Systems:
 
+### Windows
+
+Visit the [Node.js website](https://nodejs.org/en/download/) and download the installer.
+
 ### Debian Linux
 
 ```
