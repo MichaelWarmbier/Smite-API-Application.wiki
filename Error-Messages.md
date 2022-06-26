@@ -8,7 +8,7 @@ While using the application, the following error messages may occur:
 `ERROR: Player profile set to private.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when player privacy flag is set.<br>
 
-`ERROR: Invalid information (God Name / Player Name / Match ID)`<br>
+`ERROR: Invalid information (God Name / Player Name / Match ID).`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when provided credentials do not return data from API.
 
 `ERROR: Unable to fetch information.`<br>
@@ -17,7 +17,7 @@ While using the application, the following error messages may occur:
 `ERROR: Unable to create file.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to save a local file with the retrieved API data. May be caused by an invalid save path.<br>
 
-`ERROR: Method does not exists. Please contact the developer`<br>
+`ERROR: Method does not exists. Please contact the developer.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when a switch statement containing all method names defaults to none.<br>
 
 `ERROR: Invalid credential names.`<br>
