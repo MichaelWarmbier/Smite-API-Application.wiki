@@ -4,7 +4,7 @@ This application uses a command-line interface (CLI) that works by outputting in
 
 ### Login
 
-You can login to the application by using your Hi-Rez provided Developer ID and Authorization Key. These are required as they are used to access the API itself. None of the information you provide is collected and will only be used for the purpose of contacting the API.
+You can login to the application by using your Hi-Rez provided Developer ID and Authorization Key. These are required as they are used to access the API itself. None of the information you provide is collected and will only be used for the purpose of contacting the API. You can also set a custom login using the 'options' sub-menu.
 
 ### Main Menu
 
@@ -14,7 +14,6 @@ Every time you enter this menu, the current patch, platform and timestamp will b
 ### Sub-menus
 
 These menus work exactly the same as the main menu, but offer an extra option to go back by entering lowercase 'b'.
-
 
 ### Parameter Menus
 
