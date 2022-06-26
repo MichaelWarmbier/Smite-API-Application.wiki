@@ -1,5 +1,5 @@
 
-Package may be found on **npm** as [smite_api_app](https://www.npmjs.com/package/smite_api_app/access). Below are instructions for those unfamiliar.
+Package may be found on **npm** as [smite_api_app](https://www.npmjs.com/package/smite_api_app/). Below are instructions for those unfamiliar.
 
 ## Installing Node
 
