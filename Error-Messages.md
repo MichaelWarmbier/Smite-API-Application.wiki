@@ -15,10 +15,16 @@ While using the application, the following error messages may occur:
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to retrieve information from the link created for the API for any reason.<br>
 
 `ERROR: Unable to create file.`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to save a local file with the retrieved API data.
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when the application is unable to save a local file with the retrieved API data. May be caused by an invalid save path.<br>
 
 `ERROR: Method does not exists. Please contact the developer`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when a switch statement containing all method names defaults to none.<br>
+
+`ERROR: Invalid credential names.`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when updating login credentials and providing credentials that cannot be saved to .json file.<br>
+
+`ERROR: Unable to update save data.`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when the API is unable to reach save_data.json.<br>
 
 ```
 ERROR: Unable to access API properly.
