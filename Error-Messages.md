@@ -26,6 +26,9 @@ While using the application, the following error messages may occur:
 `ERROR: Unable to update save data.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when the API is unable to reach save_data.json.<br>
 
+`ERROR: API unresponsive.`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when API does not respond on login. This usually happens because of issues with the API and _not_ credentials errors.
+
 ```
 ERROR: Unable to access API properly.
 ERROR: <message>.
