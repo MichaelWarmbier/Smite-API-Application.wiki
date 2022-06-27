@@ -9,7 +9,7 @@ The code is structured very similarly to what a C++ project would look like befo
 **How can I gain API credentials?**<br>
 Credentials are provided by Hi-Rez/Titan Forge and given out at their discretion.<br>
 
-**Why is the API down/my credentials aren't working?<br>
+**Why is the API down/my credentials aren't working?**<br>
 If you're having this issue, please contact Hi-Rez/Titan Forge<br>
 
 **Why aren't my preferences saving?**<br>
