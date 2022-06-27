@@ -29,4 +29,4 @@ If incorrect information is entered, the API may return an error or a null data 
 
 ### Results
 
-Once all this is complete, your results will be returned in a JSON format either by link, file or both depending on your choices. The program will continue to run and start back at the main menu, and may be exited at any time by pressing CTRL + C on the keyboard.
+Once all this is complete, your results will be returned in either json or xml format, by link, file or both depending on your choices. The program will continue to run and start back at the main menu, and may be exited at any time by pressing CTRL + C on the keyboard.
