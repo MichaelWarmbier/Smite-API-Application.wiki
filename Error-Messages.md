@@ -21,7 +21,7 @@ While using the application, the following error messages may occur:
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when a switch statement containing all method names defaults to none.<br>
 
 `ERROR: Invalid credential names.`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Occurs when updating login credentials and providing credentials that cannot be saved to .json file.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Occurs when updating login credentials and providing credentials that cannot be saved to save_data.json.<br>
 
 `ERROR: Unable to update save data.`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Occurs when the API is unable to reach save_data.json.<br>
