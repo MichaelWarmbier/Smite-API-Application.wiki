@@ -39,7 +39,7 @@ Run the following commands after having nodejs and npm installed:
 npm install smite_api_app
 ```
 
-### Globally Instally
+### Globally Install
 
 ```
 npm install -g smite_api_app
