@@ -152,46 +152,27 @@ retrieveGodID(playerName);
 
 ## Main Function
 
-The entry and potential exit point to the application. Loops until user manually exists and prompts the user before finally passing responses as parameters in the primary wrapper. Functions as follows (heavily simplified):
+The entry and potential exit point to the application. Loops until user manually exists and prompts the user before finally passing responses as parameters in the primary wrapper.
 
-```js
+## Save File
 
-main() {
-  // initialize variables
-  displayLaunchInformation();
-  do {
-    promptLogin();
-    checkOwnership();
-    verifyLogin();A
-  while (!validInput);
-  
-  displayLoginInformation();
+Hard coded to be named `save_data.json`. Saves the following information:
 
-  do {
-    pingServer();
-    promptMainMenu();
-    swutch(main_menu_input) {
-       primaryPrompt();
-    }
-    // store first_menu_input 
+`Login`: username that user set.<br>
+`Password`: password that user set.<br>
+`DevId`: The developer ID set to be used by the saved login.<br>
+`AuthKey`: The authentication key set to be used by the saved login.<br>
+`TargetLocation`: The path set to be the location downloaded data goes to.<br>
+`Language`: The integer represented the language that will be passed to supporting methods<br>
 
-    secondaryPrompt()
-    // store second_menu_input
-
-    if (input_warrants_third_input)
-    tertiaryPrompt();
-    // store third_menu_input
-
-    if (input_warrants_fourth_input)
-      quaternaryPrompt();
-      // store fourth_menu_input
-    
-    if (input_warrants_fifth_input)
-      quinaryPrompt();
-      // store fifth_menu_input
-
-    handleInputAndCall();
-  } while (true)
+Default values:
+```json
+{
+  "Login":"",
+  "Password":"",
+  "DevId":"",
+  "AuthKey":"",
+  "TargetLocation":"",
+  "Language":1
 }
-
 ```
