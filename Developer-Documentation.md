@@ -163,7 +163,8 @@ Hard coded to be named `save_data.json`. Saves the following information:
 `DevId`: The developer ID set to be used by the saved login.<br>
 `AuthKey`: The authentication key set to be used by the saved login.<br>
 `TargetLocation`: The path set to be the location downloaded data goes to.<br>
-`Language`: The integer represented the language that will be passed to supporting methods<br>
+`Language`: The integer represented the language that will be passed to supporting methods.<br>
+`Format`: The object display format the data will be returned in.<br>
 
 Default values:
 ```json
@@ -173,6 +174,7 @@ Default values:
   "DevId":"",
   "AuthKey":"",
   "TargetLocation":"",
-  "Language":1
+  "Language":1,
+  "Format": "json"
 }
 ```
