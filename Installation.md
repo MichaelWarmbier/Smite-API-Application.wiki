@@ -77,4 +77,4 @@ However, you won't be able to create a permanent save directory or login credent
 ## Running on Replit
 
 Visit the [Replit version](https://replit.com/@Kirbout/Smite-API-Application) to access the application from the browser.<br>
-**Note**: Saved download paths or credentials will not be permanent through Replit unless you fork it yourself.
+**Note**: Saved download paths or credentials will not be permanent through Replit unless you fork it yourself. Version may be ahead in updates relative to official version on npm.
