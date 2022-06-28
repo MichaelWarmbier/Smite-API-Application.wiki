@@ -10,6 +10,14 @@ You can login to the application by using your Hi-Rez provided Developer ID and 
 
 Every time you enter this menu, the current patch, platform and timestamp will be provided. When approached with a menu listed with numerical options, type in the number of the desired option and press enter to continue.
 
+### Preferences
+
+Through the main menu, you can enter the _preferences_ menu and change the following:
+
+`Set Custom Login` - Set login information associated with previously entered credentials to avoid circumvent typing them in the future.<br>
+`Set Custom Download Path` - Set location for downloaded files to go.<br>
+`Set Return Language` - Sets the language that supported methods will return in.<br>
+`Set Return Format` - Sets the format data will be returned in; either JSON or XML.<br>
 
 ### Sub-menus
 
