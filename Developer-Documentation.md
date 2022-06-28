@@ -35,13 +35,6 @@ The base link for all of the API endpoints.
 const smiteAPI = "https://api.smitegame.com/smiteapi.svc/";
 ```
 
-The current platform.<br>
-**Note**: Does not currently have any notable use.
-
-```js
-var platform = "PC";
-```
-
 Variables used to store developer credentials and the session ID.
 
 ```js 
