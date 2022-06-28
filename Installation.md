@@ -31,7 +31,8 @@ dnf module install nodejs:<stream>
 
 ## Installing Smite API Application
 
-Run the following commands after having nodejs and npm installed:
+Run the following commands after having nodejs and npm installed:<br>
+**Note**: It's recommended that you install globally if locally is having issues. Creating a shortcut from the global install to wherever you wish to access to application from will make access easy.<br>
 
 ### Locally install to your current directory
 
