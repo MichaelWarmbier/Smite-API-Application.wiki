@@ -8,7 +8,7 @@ You can login to the application by using your Hi-Rez provided Developer ID and 
 
 ### Main Menu
 
-Every time you enter this menu, the current patch, platform and timestamp will be provided. When approached with a menu listed with numerical options, type in the number of the desired option and press enter to continue.
+Every time you enter this menu, the current patch, timestamp, return language and return format will be provided. When approached with a menu listed with numerical options, type in the number of the desired option and press enter to continue.
 
 ### Preferences
 
